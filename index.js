@@ -11,20 +11,6 @@ const MARGIN = 100; // 余白
 const ICON_SIZE = 48; // 震度アイコンの大きさ
 const EPICENTER_SIZE = 60; // 震源アイコンの大きさ
 
-// P2P地震情報の震度（scale）と、アイコンのファイル名の対応
-const ICON_NAMES = {
-  10: "1",
-  20: "2",
-  30: "3",
-  40: "4",
-  45: "5m",
-  46: "u",
-  50: "5p",
-  55: "6m",
-  60: "6p",
-  70: "7",
-};
-
 async function readJSON(file) {
   return JSON.parse(await readFile(file, "utf8"));
 }
